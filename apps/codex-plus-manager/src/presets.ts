@@ -163,6 +163,17 @@ export const PRESETS: ProviderPreset[] = [
 
   // ── 聚合/中转 ──
   {
+    id: "flameapi",
+    name: "Flame API",
+    websiteUrl: "https://api.flameapi.cn",
+    apiKeyUrl: "https://api.flameapi.cn/login",
+    category: "aggregator",
+    baseUrl: "https://api.flameapi.cn/v1",
+    protocol: "responses",
+    model: "gpt-5.5",
+    modelList: ["gpt-5.5", "gpt-5.4", "claude-opus-4.8", "claude-opus-4.7", "gpt-image-2"],
+  },
+  {
     id: "jojocode",
     name: "JOJO Code",
     websiteUrl: "https://jojocode.com/",
